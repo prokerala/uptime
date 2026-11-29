@@ -4,15 +4,15 @@
     "url": "https://www.prokerala.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.prokerala.com.ico",
     "slug": "prokerala",
-    "status": "down",
-    "uptime": "98.45%",
-    "uptimeDay": "88.08%",
+    "status": "up",
+    "uptime": "98.43%",
+    "uptimeDay": "44.91%",
     "uptimeWeek": "51.57%",
-    "uptimeMonth": "52.02%",
-    "uptimeYear": "90.69%",
+    "uptimeMonth": "50.93%",
+    "uptimeYear": "90.57%",
     "time": 309,
-    "timeDay": 5224,
-    "timeWeek": 601,
+    "timeDay": 2739,
+    "timeWeek": 576,
     "timeMonth": 324,
     "timeYear": 308,
     "dailyMinutesDown": {
@@ -83,7 +83,7 @@
       "2026-11-24": 1440,
       "2026-11-27": 176,
       "2026-11-26": 765,
-      "2026-11-29": 172
+      "2026-11-29": 793
     }
   },
   {
